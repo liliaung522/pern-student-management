@@ -87,7 +87,7 @@ function App() {
           <span className="brand-icon"><GraduationCap size={23} /></span>
           <span>Campus<span className="brand-light">Desk</span></span>
         </a>
-        <span className="topbar-tag">PERN STACK LEARNING PROJECT By Ko Nay Win Aung</span>
+        <span className="topbar-tag">PERN STACK LEARNING PROJECT By Ko Nay Sayar Gyi</span>
       </header>
 
       <section className="hero">
